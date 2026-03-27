@@ -1,0 +1,3 @@
+# devops-project
+First Devops project
+"github_pat_ 11AQTLKKQ0kwWdpOhQholK_ sWeWZXYIvnNKogWkeTclHcphOHRJWIvJuDTxNXyhD8dIV66HCKGG98jDU4G"
